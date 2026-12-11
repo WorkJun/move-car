@@ -33,7 +33,7 @@
     document.getElementById('message').textContent = '链接中缺少有效的车主手机号，请检查二维码。';
     return;
   }
-  document.getElementById('phone').textContent = phone;
+  document.getElementById('phone').textContent = phone.slice(0, 3) + '****' + phone.slice(7);
   document.getElementById('call').href = 'tel:' + phone;
   document.getElementById('contact').hidden = false;
   document.getElementById('copy').addEventListener('click', function () {
